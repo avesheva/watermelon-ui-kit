@@ -135,17 +135,19 @@ withDefaults(defineProps<SvgIconPropsType>(), {
 
     <g v-if="icon === ICON_TYPES.SHORT_ANSWER">
       <path
-        d="M2.2 0.8H11.8C12.57 0.8 13.2 1.43 13.2 2.2V11.8C13.2 12.57 12.57 13.2 11.8 13.2H2.2C1.43 13.2 0.8 12.57 0.8
-        11.8V2.2C0.8 1.43 1.43 0.8 2.2 0.8Z"
-        fill="white"
-        stroke="black"
+        d="M2.2 0.8H11.8C12.4627 0.8 13 1.33726 13 2V12C13 12.6627 12.4627 13.2 11.8 13.2H2.2C1.53726 13.2 1 12.6627 1
+        12V2C1 1.33726 1.53726 0.8 2.2 0.8Z"
+        fill="none"
+        :stroke="color"
         :stroke-width="1.2"
         :opacity="opacity"
       />
       <path
-        d="M3.2 4H10.8V5.1H3.2V4ZM3.2 6.45H8.2V7.55H3.2V6.45ZM3.2 8.9H6.8V10H3.2V8.9Z"
+        d="M3.4 4.2H10.6M3.4 6.9H8.5"
+        :stroke="color"
+        :stroke-width="1.2"
+        stroke-linecap="round"
         :opacity="opacity"
-        :fill="color"
       />
     </g>
   </svg>
