@@ -11,7 +11,8 @@ import { ICON_TYPES } from '@/constants/icons'
  *
  * Just simple Vue component for showing some custom svg icons
  *
- * There are values available for required **icon** prop: `chess`, `check-circle`, `check-square`, `left-right-arrow`.
+ * There are values available for required **icon** prop: `chess`, `check-circle`, `check-square`, `left-right-arrow`,
+ * `short-answer`.
  **/
 
 const meta = {
@@ -48,6 +49,12 @@ export const SquareCheckbox: Story = {
 export const LeftRightArrow: Story = {
   args: {
     icon: ICON_TYPES.LEFT_RIGHT_ARROW,
+  },
+}
+
+export const ShortAnswer: Story = {
+  args: {
+    icon: ICON_TYPES.SHORT_ANSWER,
   },
 }
 

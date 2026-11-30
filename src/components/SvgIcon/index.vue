@@ -2,7 +2,7 @@
 import { ICON_TYPES } from '@/constants/icons'
 
 export type iconType = typeof ICON_TYPES.CHECK_CIRCLE | typeof ICON_TYPES.CHECK_SQUARE
-  | typeof ICON_TYPES.LEFT_RIGHT_ARROW | typeof ICON_TYPES.CHESS
+  | typeof ICON_TYPES.LEFT_RIGHT_ARROW | typeof ICON_TYPES.CHESS | typeof ICON_TYPES.SHORT_ANSWER
 
 export type SvgIconPropsType = {
   icon: iconType,
@@ -128,6 +128,22 @@ withDefaults(defineProps<SvgIconPropsType>(), {
         6.12074 13.9552 6.19847 13.9629 6.27849C14.1042 7.64382 13.8402 9.02055 13.2038 10.2367C12.5674 11.4529 11.5868
         12.4547 10.3845 13.1169C9.5608 13.5933 8.64543 13.8896 7.6988 13.9863C7.45818 13.9863 7.20979 13.9863 6.97692
         13.9863Z"
+        :opacity="opacity"
+        :fill="color"
+      />
+    </g>
+
+    <g v-if="icon === ICON_TYPES.SHORT_ANSWER">
+      <path
+        d="M2.2 0.8H11.8C12.57 0.8 13.2 1.43 13.2 2.2V11.8C13.2 12.57 12.57 13.2 11.8 13.2H2.2C1.43 13.2 0.8 12.57 0.8
+        11.8V2.2C0.8 1.43 1.43 0.8 2.2 0.8Z"
+        fill="white"
+        stroke="black"
+        :stroke-width="1.2"
+        :opacity="opacity"
+      />
+      <path
+        d="M3.2 4H10.8V5.1H3.2V4ZM3.2 6.45H8.2V7.55H3.2V6.45ZM3.2 8.9H6.8V10H3.2V8.9Z"
         :opacity="opacity"
         :fill="color"
       />
