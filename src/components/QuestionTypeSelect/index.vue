@@ -9,7 +9,7 @@ export type OptionType = {
   value: number,
   label: string,
   icon: typeof ICON_TYPES.CHECK_CIRCLE | typeof ICON_TYPES.CHECK_SQUARE | typeof ICON_TYPES.LEFT_RIGHT_ARROW
-    | typeof ICON_TYPES.CHESS,
+    | typeof ICON_TYPES.CHESS | typeof ICON_TYPES.SHORT_ANSWER,
 }
 
 const props = defineProps<{
@@ -39,6 +39,11 @@ const options: OptionType[] = [
     value: QUESTION_TYPES.CHESS,
     label: QUESTION_TYPES_LABELS[QUESTION_TYPES.CHESS],
     icon: ICON_TYPES.CHESS,
+  },
+  {
+    value: QUESTION_TYPES.SHORT_ANSWER,
+    label: QUESTION_TYPES_LABELS[QUESTION_TYPES.SHORT_ANSWER],
+    icon: ICON_TYPES.SHORT_ANSWER,
   },
 ]
 

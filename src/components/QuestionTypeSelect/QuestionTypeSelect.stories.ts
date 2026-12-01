@@ -9,7 +9,7 @@ import { QUESTION_TYPES } from '@/constants'
  * import { QuestionTypeSelect } from 'watermelon-ui-kit'
  * ```
  *
- * Just question type select. For now, we have 4 question types, probably will add new in the future.
+ * Just question type select. For now, we have 5 question types, probably will add new in the future.
  **/
 
 const meta = {

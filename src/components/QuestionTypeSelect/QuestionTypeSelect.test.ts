@@ -23,7 +23,7 @@ describe('QuestionTypeSelect', () => {
     await wrapper.find('.selected').trigger('click')
 
     const options = wrapper.findAll('li')
-    expect(options.length).toBe(4)
+    expect(options.length).toBe(Object.keys(QUESTION_TYPES).length)
     optionsLabels.forEach((label, index) => {
       expect(options[index].text()).toContain(label)
     })

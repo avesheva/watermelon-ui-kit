@@ -3,6 +3,7 @@ export const QUESTION_TYPES = {
   MULTIPLE_VARIANTS: 2,
   DRAGGABLE_ORDER: 3,
   CHESS: 4,
+  SHORT_ANSWER: 5,
 }
 
 export const QUESTION_TYPES_LABELS = {
@@ -10,4 +11,5 @@ export const QUESTION_TYPES_LABELS = {
   [QUESTION_TYPES.MULTIPLE_VARIANTS]: 'Multiple Variants',
   [QUESTION_TYPES.DRAGGABLE_ORDER]: 'Draggable Order',
   [QUESTION_TYPES.CHESS]: 'Chess',
+  [QUESTION_TYPES.SHORT_ANSWER]: 'Short Answer',
 }
